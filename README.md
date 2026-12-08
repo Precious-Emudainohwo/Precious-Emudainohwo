@@ -27,23 +27,31 @@ I build **interactive Excel dashboards** that help businesses visualize trends, 
 ### 📊 [Bike-Sales-Dashboard](https://github.com/Precious-Emudainohwo/Bike-Sales-Dashboard)  
 Interactive Excel dashboard analyzing **bike sales trends, customer demographics, and product performance**. Includes dynamic slicers and charts for trend exploration.
 
-#### Dashboard Screenshots
-![Bike Sales Overview](Bike-Sales-Dashboard/screenshot1.png)  
-*Overview of bike sales trends and KPIs*  
 
-![Bike Sales Region Analysis](Bike-Sales-Dashboard/screenshot2.png)  
+#### Dashboard Screenshots
+
+![Bike Sales Overview](https://github.com/Precious-Emudainohwo/Bike-Sales-Dashboard/blob/main/dashboard-preview.png.png)
+
+*Overview of bike sales trends and KPIs*
+
+![Bike Sales Region Analysis](https://github.com/Precious-Emudainohwo/Bike-Sales-Dashboard/blob/main/screenshot2.png)
+
 *Revenue comparison by region and product category*
 
 ---
 
-### 📈 [-Sales-Analysis-Dashboard](https://github.com/Precious-Emudainohwo/-Sales-Analysis-Dashboard)  
+### 📈 [-Sales-Analysis-Dashboard](https://github.com/Precious-Emudainohwo/-Sales-Analysis-Dashboard)
+
 Excel dashboard providing **sales performance insights**, revenue comparisons, and profitability highlights.
 
 #### Dashboard Screenshots
-![Sales Analysis Overview](-Sales-Analysis-Dashboard/screenshot1.png)  
-*Overall revenue and unit sales trends*  
 
-![Sales Analysis Product Insights](-Sales-Analysis-Dashboard/screenshot2.png)  
+![Sales Analysis Overview](https://github.com/Precious-Emudainohwo/-Sales-Analysis-Dashboard/blob/main/Dashboard-Preview.png.png)
+
+*Overall revenue and unit sales trends*
+
+![Sales Analysis Product Insights](https://github.com/Precious-Emudainohwo/-Sales-Analysis-Dashboard/blob/main/screenshot2.png)
+
 *Top products and profitability analysis*
 
 ---
