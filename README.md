@@ -21,38 +21,33 @@ I build **interactive Excel dashboards** that help businesses visualize trends, 
 | Excel (Pivot Tables, Power Query, Charts) | Slicers, Dynamic Dashboards | KPI Tracking, Insights | Git & GitHub |
 
 ---
-
 ## 🚀 Featured Projects
 
-### 📊 [Bike-Sales-Dashboard](https://github.com/Precious-Emudainohwo/Bike-Sales-Dashboard)  
-Interactive Excel dashboard analyzing **bike sales trends, customer demographics, and product performance**. Includes dynamic slicers and charts for trend exploration.
+### 📦 [Inventory Sales Dashboard](https://github.com/Precious-Emudainohwo/Inventory-Sales-Dashboard)
 
+Interactive Excel dashboard analyzing inventory and sales performance.
 
-#### Dashboard Screenshots
+#### Dashboard Screenshot
 
-![Bike Sales Overview](https://github.com/Precious-Emudainohwo/Bike-Sales-Dashboard/blob/main/dashboard-preview.png.png)
+![Inventory Sales Dashboard Preview](https://github.com/Precious-Emudainohwo/Inventory-Sales-Dashboard/blob/main/Dashboard-Preview.Png.png)
 
-*Overview of bike sales trends and KPIs*
+*Inventory and sales dashboard overview*
 
-![Bike Sales Region Analysis](https://github.com/Precious-Emudainohwo/Bike-Sales-Dashboard/blob/main/screenshot2.png)
-
-*Revenue comparison by region and product category*
+[View Project on GitHub](https://github.com/Precious-Emudainohwo/Inventory-Sales-Dashboard)
 
 ---
 
-### 📈 [-Sales-Analysis-Dashboard](https://github.com/Precious-Emudainohwo/-Sales-Analysis-Dashboard)
+### 🍪 [B-J Biscuit Sales Dashboard](https://github.com/Precious-Emudainohwo/B-J-Biscuit-Sales-Dashboard)
 
-Excel dashboard providing **sales performance insights**, revenue comparisons, and profitability highlights.
+Excel dashboard providing insights into B-J Biscuit sales performance.
 
-#### Dashboard Screenshots
+#### Dashboard Screenshot
 
-![Sales Analysis Overview](https://github.com/Precious-Emudainohwo/-Sales-Analysis-Dashboard/blob/main/Dashboard-Preview.png.png)
+![B-J Biscuit Sales Dashboard Preview](https://github.com/Precious-Emudainohwo/B-J-Biscuit-Sales-Dashboard/blob/main/Dashboard%20Preview.png.png)
 
-*Overall revenue and unit sales trends*
+*B-J Biscuit sales dashboard overview*
 
-![Sales Analysis Product Insights](https://github.com/Precious-Emudainohwo/-Sales-Analysis-Dashboard/blob/main/screenshot2.png)
-
-*Top products and profitability analysis*
+[View Project on GitHub](https://github.com/Precious-Emudainohwo/B-J-Biscuit-Sales-Dashboard)
 
 ---
 
