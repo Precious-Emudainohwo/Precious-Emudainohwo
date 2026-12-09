@@ -53,25 +53,8 @@ Excel dashboard providing insights into B-J Biscuit sales performance.
 
 ## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-PreciousEmy-blue?style=flat-square&logo=linkedin)](YOUR-LINKEDIN-URL)  
-[![Email](https://img.shields.io/badge/Email-PreciousEmy-red?style=flat-square&logo=gmail)](mailto:emudainohwop@mail.com)
+[![LinkedIn] https://www.linkedin.com/in/precious-emudainohwo/ 
+
 
 ---
 
-## 🌟 Fun Fact
-I enjoy **transforming numbers into meaningful insights** and creating dashboards that tell a story at a glance!
-
-<!--
-**Precious-Emudainohwo/Precious-Emudainohwo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
